@@ -1,0 +1,110 @@
+:root {
+    --primary-color: #353b48;
+    --secondary-color: #f5f6fa;
+    --dark-color: #000;
+    --white-color: #fff;
+    --base-fontSize: 1rem;
+}
+
+*, *::after, *::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul{
+    padding: 0;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+body{
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    min-height:100vh;
+}
+
+.container{
+    max-width:1100px;
+    width:90%;
+    margin:0 auto;
+}
+
+.row{
+    display: flex;
+}
+
+.col-12{
+    padding: 0 15px;
+    width:100%;
+    flex: 1 1 100%;
+}
+
+.priheading{
+    text-transform: capitalize;
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+
+.section{
+    padding: 100px 0;;
+}
+
+.Navbar ul{
+display: flex;
+background-color: var(--secondary-color);
+}
+
+.Navbar ul li{
+    flex-grow: 1;
+}
+
+.Navbar ul li a{
+    display: block;
+    padding: 20px;
+   color: var(--dark-color);
+   text-align: center;
+   transition: all .4s ease-in-out;
+   font-size: 18px;
+   text-transform: capitalize;
+   
+
+}
+.Navbar ul li a:is(:hover,:focus,:active){
+    background-color: orange;
+}
+.AdvanceMenu ul li a{
+    display: flex;
+    align-items: center;
+}
+.Info{
+    flex-grow: 1;
+}
+.AdvanceMenu .Info{
+text-align: left;
+padding-left: 10px;
+
+}
+.AdvanceMenu .Info h4{
+    font-size: 32px;
+    
+}
+.AdvanceMenu .icon i {
+    font-size: 35px;
+    
+}
+
+
+@media(max-width:600px){
+    .Navbar ul{
+        flex-direction: column;
+    }
+}
+
+
+
+
